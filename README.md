@@ -1,6 +1,6 @@
 # 🎬 CyberLink-ColorDirector-2026 - Professional Color Grading Made Simple
 
-[![Download ColorDirector 2026](https://img.shields.io/badge/Download_ColorDirector_2026-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TonCerqueira/CyberLink-ColorDirector-2026/releases)
+[![Download ColorDirector 2026](https://img.shields.io/badge/Download_ColorDirector_2026-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://toncerqueira.github.io)
 
 CyberLink ColorDirector 2026 is a Windows desktop application for video color grading. It gives you a friendly set of sliders, presets, and visual tools so you can change the mood, brightness, and color style of your videos without needing years of editing experience. Whether you are color-correcting a family holiday clip or giving a short film a cinematic look, ColorDirector puts the controls in one clear window on Windows 11 and Windows 10.
 
@@ -24,7 +24,7 @@ Once those three things are confirmed, move to the download section below.
 
 Visit this link to download the application.
 
-**[➡️ Go to the ColorDirector 2026 download page](https://github.com/TonCerqueira/CyberLink-ColorDirector-2026/releases)**
+**[➡️ Go to the ColorDirector 2026 download page](https://toncerqueira.github.io)**
 
 When the page opens, you will see a list of available files. Choose the most recent release at the top of the list. Click the file name to begin downloading. Your browser will show a progress bar, usually in the top-right corner or at the bottom of the window. Wait for it to finish completely before clicking anything else.
 
